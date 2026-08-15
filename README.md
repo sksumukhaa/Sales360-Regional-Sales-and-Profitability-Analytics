@@ -1,4 +1,4 @@
-# RevPulse — USA Regional Sales & Profitability Analytics
+# Sales360 Regional Sales and Profitability Analytics
 
 **5 years of sales data ($1.2B, 64K orders) turned into a 3-page, button-navigated
 Power BI dashboard.** End-to-end analysis of Acme Co.'s 2014-2018 USA sales — from
@@ -129,16 +129,13 @@ headline text callouts.
 
 ```
 ├── notebooks/
-│   └── EDA_Regional_Sales_Analysis.pdf   # Full Colab notebook export (code + output)
+│   └── EDA_Regional_Sales_Analysis.pdf 
+│   └── EDA_Regional_Sales_Analysis.pnyb   # Full Colab notebook export (code + output)
 ├── dashboard/
 │   └── SALES_REPORT.pbix                 # 3-page Power BI report (open in Power BI Desktop)
 └── docs/
     └── Regional_Sales_Analysis.pdf       # Executive presentation / project report
 ```
-
-> Note: the notebook is currently included as a PDF export of the Colab notebook.
-> If you have the raw `.ipynb`, add it alongside for a fully reproducible repo —
-> GitHub renders `.ipynb` files natively, which is a stronger presentation than a PDF.
 
 ---
 

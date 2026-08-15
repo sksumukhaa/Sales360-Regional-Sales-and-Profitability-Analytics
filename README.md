@@ -1,4 +1,4 @@
-# Sales360 Regional Sales and Profitability Analytics
+# Sales360: Regional Sales and Profitability Analytics
 
 **5 years of sales data ($1.2B, 64K orders) turned into a 3-page, button-navigated
 Power BI dashboard.** End-to-end analysis of Acme Co.'s 2014-2018 USA sales — from

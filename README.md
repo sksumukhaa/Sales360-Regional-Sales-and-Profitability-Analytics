@@ -23,7 +23,7 @@ Power BI dashboard.** End-to-end analysis of Acme Co.'s 2014-2018 USA sales from
 
 - **Seasonality is real and repeatable**: revenue cycles $24M-$26M monthly, peaking
   May-June, bottoming every January/April (as low as $95M in the annual dip).
-- **Revenue is SKU-concentrated** — Products 25 & 26 alone generate **$110M + $118M**,
+- **Revenue is SKU-concentrated**: Products 25 & 26 alone generate **$110M + $118M**,
   well ahead of the next tier ($68M-$78M).
 - **Channel trade-off**: Wholesale captures 54.1% of volume, but **Export carries the
   highest average margin (37.93% vs. 37.09% Wholesale)**, a genuinely tight spread
